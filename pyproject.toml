@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "churn-thesis"
+version = "0.3.0"
+description = "Reproducible dynamic-selection benchmarks and local explanations for customer churn"
+readme = "README.md"
+authors = [{name = "Elia Rezaeian"}]
+requires-python = ">=3.10,<3.13"
+dependencies = [
+  "numpy==1.26.4", "scipy==1.14.1", "pandas==2.2.3",
+  "scikit-learn==1.5.2", "matplotlib==3.9.4", "joblib==1.4.2",
+  "DESlib==0.3.7", "lime==0.2.0.1", "threadpoolctl==3.8.0",
+]
+
+[project.scripts]
+churn-thesis = "churn_thesis.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

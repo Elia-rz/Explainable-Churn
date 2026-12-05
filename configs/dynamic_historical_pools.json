@@ -1,0 +1,108 @@
+{
+  "description": "Historical pool-parameter profile recovered from the real-data appendix. Modern API names, probability-enabled SVMs, converged logistic fits, one-hot preprocessing, disjoint DSEL and three-fold CV remain intentional departures. This is not exact historical execution.",
+  "seed": 0,
+  "model_seed": 123,
+  "test_fraction": 0.3,
+  "dsel_fraction": 0.3,
+  "cv_folds": 3,
+  "neighbor_k": 7,
+  "pools": [
+    "default_bagging",
+    "bagging_tree",
+    "random_forest",
+    "bagging_svm",
+    "heterogeneous"
+  ],
+  "pool_definitions": {
+    "default_bagging": {
+      "kind": "bagging_tree",
+      "parameters": {
+        "n_estimators": 10
+      }
+    },
+    "bagging_tree": {
+      "kind": "bagging_tree",
+      "parameters": {
+        "n_estimators": 100,
+        "max_samples": 0.6,
+        "estimator__criterion": "entropy",
+        "estimator__max_depth": 4,
+        "estimator__min_samples_leaf": 1,
+        "estimator__min_samples_split": 6
+      }
+    },
+    "random_forest": {
+      "kind": "random_forest",
+      "parameters": {
+        "n_estimators": 300,
+        "criterion": "entropy",
+        "max_features": "sqrt",
+        "min_samples_leaf": 3,
+        "min_samples_split": 7,
+        "max_depth": 5
+      }
+    },
+    "bagging_svm": {
+      "kind": "bagging_svm",
+      "parameters": {
+        "n_estimators": 100,
+        "max_samples": 0.6,
+        "estimator__C": 233.57214690901213,
+        "estimator__gamma": 0.04832930238571752,
+        "estimator__probability": true
+      }
+    },
+    "bagging_knn": {
+      "kind": "bagging_knn",
+      "parameters": {
+        "n_estimators": 20,
+        "estimator__n_neighbors": 30,
+        "estimator__weights": "distance"
+      }
+    },
+    "bagging_logistic": {
+      "kind": "bagging_logistic",
+      "parameters": {
+        "n_estimators": 50,
+        "max_samples": 0.7,
+        "estimator__C": 13.257113655901108,
+        "estimator__penalty": "l2"
+      }
+    },
+    "plain_knn": {
+      "kind": "knn",
+      "parameters": {
+        "n_neighbors": 30,
+        "weights": "distance"
+      }
+    },
+    "heterogeneous": {
+      "kind": "heterogeneous",
+      "members": [
+        "random_forest",
+        "bagging_knn",
+        "plain_knn",
+        "bagging_logistic",
+        "bagging_svm"
+      ]
+    }
+  },
+  "methods": {
+    "OLA": {},
+    "MCB": {},
+    "APriori": {},
+    "APosteriori": {},
+    "LCA": {},
+    "MLA": {},
+    "Rank": {},
+    "KNORA-U": {},
+    "KNORA-E": {},
+    "DES-P": {},
+    "KNOP": {},
+    "DESClustering": {},
+    "DESKNN": {},
+    "DESMI": {},
+    "DESKL": {},
+    "META-DES": {}
+  }
+}

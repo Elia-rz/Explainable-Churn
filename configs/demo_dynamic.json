@@ -1,0 +1,81 @@
+{
+  "description": "Synthetic quick demo: three dynamic selectors and two pools; intended for execution, not real-world performance claims.",
+  "seed": 0,
+  "model_seed": 123,
+  "test_fraction": 0.3,
+  "dsel_fraction": 0.3,
+  "cv_folds": 3,
+  "neighbor_k": 7,
+  "pools": [
+    "bagging_tree",
+    "random_forest"
+  ],
+  "pool_definitions": {
+    "default_bagging": {
+      "kind": "bagging_tree",
+      "parameters": {
+        "n_estimators": 10
+      }
+    },
+    "bagging_tree": {
+      "kind": "bagging_tree",
+      "parameters": {
+        "n_estimators": 20,
+        "estimator__max_depth": 8,
+        "estimator__min_samples_leaf": 2
+      }
+    },
+    "random_forest": {
+      "kind": "random_forest",
+      "parameters": {
+        "n_estimators": 50,
+        "max_depth": 8,
+        "min_samples_leaf": 2
+      }
+    },
+    "bagging_svm": {
+      "kind": "bagging_svm",
+      "parameters": {
+        "n_estimators": 5,
+        "max_samples": 0.6
+      }
+    },
+    "bagging_knn": {
+      "kind": "bagging_knn",
+      "parameters": {
+        "n_estimators": 10,
+        "estimator__n_neighbors": 5,
+        "estimator__weights": "distance"
+      }
+    },
+    "bagging_logistic": {
+      "kind": "bagging_logistic",
+      "parameters": {
+        "n_estimators": 10,
+        "max_samples": 0.7
+      }
+    },
+    "plain_knn": {
+      "kind": "knn",
+      "parameters": {
+        "n_neighbors": 5,
+        "weights": "distance"
+      }
+    },
+    "heterogeneous": {
+      "kind": "heterogeneous",
+      "members": [
+        "random_forest",
+        "bagging_knn",
+        "plain_knn",
+        "bagging_logistic",
+        "bagging_svm"
+      ]
+    }
+  },
+  "methods": {
+    "OLA": {},
+    "KNOP": {},
+    "META-DES": {}
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "created_utc": "2026-12-05T18:41:46.600715+00:00",
+  "elapsed_seconds": 131.59361300699993,
+  "total_rows": 4926,
+  "development_rows": 3448,
+  "test_rows": 1478,
+  "method_count": 16,
+  "pool_count": 7,
+  "configuration_count": 112,
+  "successful_cv_configurations": 112,
+  "successful_test_configurations": 112,
+  "error_count": 0,
+  "pool_training_rows_final": 2413,
+  "dsel_rows_final": 1035,
+  "selected_candidate": "random_forest__DESClustering__0",
+  "limitations": [
+    "Prepared DataShort1.csv is used; raw-feature reconstruction is not part of this run.",
+    "This holdout was already inspected in v1; treat this expanded analysis as exploratory.",
+    "This configuration is not an exact historical reproduction; see profile description and guide.",
+    "Outcome/observation timing in the supplied features remains unverified."
+  ],
+  "python_version": "3.12.16",
+  "package_versions": {
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.5.2",
+    "DESlib": "0.3.7",
+    "joblib": "1.4.2"
+  },
+  "data_access": "Private research dataset; row-level inputs, split assignments, predictions, model artifacts, and explanation backgrounds are excluded.",
+  "result_type": "Exploratory compact rerun on prepared private data; not reproducible from the synthetic demo."
+}

@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-05",
+  "python": "3.12.16",
+  "environment": "Linux",
+  "automated_tests_passed": 12,
+  "public_synthetic_rows": 600,
+  "quick_demo_configurations_completed": 6,
+  "full_demo_configurations_completed": 112,
+  "full_demo_recorded_errors": 0,
+  "prediction_cli": "completed; probabilities matched saved held-out demo results",
+  "explanation_cli": "completed; low local fidelity is explicitly documented",
+  "remote_ci": "workflow provided; not executed on GitHub yet"
+}

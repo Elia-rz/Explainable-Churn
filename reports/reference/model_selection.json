@@ -1,0 +1,25 @@
+{
+  "selected_candidate": "random_forest__DESClustering__0",
+  "selection_rule": "Highest mean development CV F1 for label 1, before final test evaluation",
+  "winner": {
+    "candidate": "random_forest__DESClustering__0",
+    "pool": "random_forest",
+    "method": "DESClustering",
+    "family": "DES",
+    "parameters": {},
+    "cv_completed_folds": 3,
+    "cv_status": "ok",
+    "cv_mean_accuracy": 0.8288858616818658,
+    "cv_std_accuracy": 0.008949955574800161,
+    "cv_mean_precision_label_1": 0.7768399054061487,
+    "cv_std_precision_label_1": 0.02382144474969101,
+    "cv_mean_recall_label_1": 0.7791262969834398,
+    "cv_std_recall_label_1": 0.019754812984342195,
+    "cv_mean_f1_label_1": 0.7774352125465179,
+    "cv_std_f1_label_1": 0.007927863735129707,
+    "cv_mean_roc_auc": 0.9056794692039003,
+    "cv_std_roc_auc": 0.006667787099111561,
+    "cv_mean_average_precision": 0.8255088491617765,
+    "cv_std_average_precision": 0.008457693479168957
+  }
+}

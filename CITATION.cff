@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you refer to this research software, please cite it using this metadata."
+title: "Explainable Churn: Dynamic Selection Benchmarks"
+type: software
+version: 0.3.0
+date-released: 2026-12-05
+authors:
+  - family-names: Rezaeian
+    given-names: Elia
+abstract: "A research workflow for comparing dynamic classifier and ensemble selection for customer churn, with training-only preprocessing, configurable classifier pools, and local explanations."
+keywords:
+  - customer churn
+  - dynamic ensemble selection
+  - explainable machine learning
+  - reproducibility

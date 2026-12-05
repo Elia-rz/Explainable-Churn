@@ -1,0 +1,15 @@
+digraph Evaluation {
+  graph [rankdir=LR, bgcolor="white", pad="0.25", nodesep="0.38", ranksep="0.55", splines=polyline];
+  node [shape=box, style="rounded,filled", fillcolor="#F4F8FC", color="#DAE4ED", fontname="DejaVu Sans", fontsize=13, fontcolor="#123048", margin="0.18,0.14"];
+  edge [color="#7B91A5", arrowsize=0.7, penwidth=1.4, fontname="DejaVu Sans", fontsize=10, fontcolor="#526B7F"];
+  features [label="Prepared\ncustomer features", fillcolor="#0C263B", fontcolor="white", color="#0C263B"];
+  development [label="Development\n70% of users", fillcolor="#E7F7F3", color="#81CCBD"];
+  cv [label="Within each CV fold\n\nPool rows: fit preprocessing + classifiers\nDSEL rows: fit the selector\nValidation rows: score the configuration", fillcolor="#E7F7F3", color="#81CCBD", fontsize=12];
+  choose [label="Choose using\nmean CV F1", fillcolor="#0C263B", fontcolor="white", color="#0C263B"];
+  evaluate [label="Refit on development\nEvaluate fixed configurations\non the holdout", fillcolor="#FFF0EA", color="#F39C82"];
+  holdout [label="Fixed holdout\n30% of users", fillcolor="#FFF0EA", color="#F39C82"];
+  features -> development -> cv -> choose -> evaluate;
+  features -> holdout;
+  holdout -> evaluate [label="Used after CV selection", color="#D77C62"];
+  {rank=same; development; holdout;}
+}

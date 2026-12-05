@@ -1,0 +1,27 @@
+# Full dependency snapshot of the verified Linux / Python 3.12 run.
+# Use pyproject.toml (pip install -e .) for normal setup on another platform.
+contourpy==1.3.3
+cycler==0.12.1
+DESlib==0.3.7
+fonttools==4.69.1
+ImageIO==2.38.2
+joblib==1.4.2
+kiwisolver==1.5.1
+lazy-loader==0.6
+lime==0.2.0.1
+matplotlib==3.9.4
+networkx==3.7
+numpy==1.26.4
+packaging==26.4
+pandas==2.2.3
+pillow==13.0.0
+pyparsing==3.3.3
+python-dateutil==4.0.0
+pytz==2026.6
+scikit-image==0.26.0
+scikit-learn==1.5.2
+scipy==1.14.1
+threadpoolctl==3.8.0
+tifffile==2026.3.3
+tqdm==4.70.1
+tzdata==2026.6
